@@ -1,1 +1,1 @@
-Welcome to the byuitechops.github.io wiki!
+Welcome to the BYU - Idaho Quality Assurance Repo! This is where we host our code for the BYU - Idaho Accessibility Site, as well as the employee portals for ourselves and the review team. [Knowledge](Knowledge)
