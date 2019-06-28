@@ -6,7 +6,7 @@ Table of Contents
 3. [Pages](Pages)
 4. [Services](Services)
 5. [Styles](Styles)
-6. [External Tools](External Tools)
+6. [External Tools]('External Tools')
 
 This is our second primary usage for this repo. It is our BYU - I Quality Assurance portal. This is hosted on Github, and run off jQuery and JavaScript.
 
