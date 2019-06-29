@@ -5,6 +5,7 @@
 </p>
 <br>
 <h3>Angular</h3>
+![Angular Logo](https://angular.io/assets/images/logos/angularjs/AngularJS-Shield.svg)
 <p>
   <a href="https://angular.io/">Angular.io</a> will be one of your greatest friends when it comes to Angular. That and YouTube. The first thing is you want to do the intruduction Angular Activity.
   Angular is a JavaScript framework. It is based of the idea of a single page website, so that your site loads faster. It was made this way so that if needed, this could go for a while without major rewrites.
